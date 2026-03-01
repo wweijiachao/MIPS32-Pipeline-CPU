@@ -1,0 +1,15 @@
+C:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v {1 {vlog -work work -stats=none C:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module top_module
+
+Top level modules:
+	top_module
+
+} {} {}} C:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v {1 {vlog -work work -stats=none C:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v
+Model Technology ModelSim ALTERA vlog 10.3d Compiler 2014.10 Oct  7 2014
+-- Compiling module top_module_tb
+
+Top level modules:
+	top_module_tb
+
+} {} {}}

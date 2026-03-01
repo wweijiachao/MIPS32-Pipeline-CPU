@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/weiji/Desktop/dddd
+vdff1
+Z0 !s110 1716418028
+!i10b 1
+!s100 fGALZNW;I1?Yb=gnbK[933
+Ik6Mm9Co=6F1i?H43FZNIX1
+Z1 V`JN@9S9cnhjKRR_L]QIcM3
+Z2 dC:/Users/weiji/Desktop/guoyanExp/preparation
+w1716392624
+8C:\Users\weiji\Desktop\guoyanExp\preparation\dff1.v
+FC:\Users\weiji\Desktop\guoyanExp\preparation\dff1.v
+L0 1
+Z3 OV;L;10.3d;59
+r1
+!s85 0
+31
+!s108 1716418028.095000
+!s107 C:\Users\weiji\Desktop\guoyanExp\preparation\dff1.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\weiji\Desktop\guoyanExp\preparation\dff1.v|
+!i113 1
+Z4 o-work work
+vdff1_tb
+R0
+!i10b 1
+!s100 4SS[PO45o@IBXT6m3Sofk3
+IeShjAL`S`>3AUoezVCJK;1
+R1
+R2
+w1716418020
+8C:/Users/weiji/Desktop/guoyanExp/preparation/dff1_tb.v
+FC:/Users/weiji/Desktop/guoyanExp/preparation/dff1_tb.v
+L0 2
+R3
+r1
+!s85 0
+31
+!s108 1716418028.020000
+!s107 C:/Users/weiji/Desktop/guoyanExp/preparation/dff1_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/weiji/Desktop/guoyanExp/preparation/dff1_tb.v|
+!i113 1
+R4
+vtop_module
+Z5 !s110 1716418861
+!i10b 1
+!s100 D2fiOVWTkYF43^JI^0M5@2
+IBn9?URe<3MI35^]nBOlgY1
+R1
+R2
+w1716418647
+8C:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v
+FC:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v
+L0 1
+R3
+r1
+!s85 0
+31
+!s108 1716418861.512000
+!s107 C:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/weiji/Desktop/guoyanExp/pre2/top_module.v|
+!i113 1
+R4
+vtop_module_tb
+R5
+!i10b 1
+!s100 R_>==i5EL<[YLG9Bc]9Be2
+IiI1ce7`XG0DdS@dgmi]V[1
+R1
+R2
+w1716418838
+8C:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v
+FC:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v
+L0 2
+R3
+r1
+!s85 0
+31
+!s108 1716418861.567000
+!s107 C:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/weiji/Desktop/guoyanExp/pre2/top_module_tb.v|
+!i113 1
+R4

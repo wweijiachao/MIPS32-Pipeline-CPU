@@ -1,0 +1,26 @@
+// 指令中的字段
+`define FUNCT_ADDU 6'b100001
+`define FUNCT_SUBU 6'b100011
+`define FUNCT_ADD 6'b100000
+`define FUNCT_AND 6'b100100
+`define FUNCT_OR 6'b100101
+`define FUNCT_SLT 6'b101010
+
+// OP
+`define OP_RTYPE 6'b000000
+`define OP_ADDI 6'b001000
+`define OP_ADDIU 6'b001001
+`define OP_ANDI 6'b001100
+`define OP_ORI 6'b001101
+`define OP_LUI 6'b001111
+`define OP_SW 6'b101011
+`define OP_LW 6'b100011
+
+// aluop
+`define ADD 4'b0001
+`define SUBU 4'b0010
+`define AND 4'b0011
+`define OR 4'b0100
+`define SLT 4'b0101
+
+`define LUI 4'b0110
